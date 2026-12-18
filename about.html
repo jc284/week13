@@ -5,15 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>my-web · 내 정보</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/w3-css/4.1.0/w3.min.css">
+    <script src="app.js" defer></script>
   </head>
   <body class="w3-light-grey">
     <header class="w3-container w3-teal w3-padding-16">
       <h1>내 정보</h1>
     </header>
-    <nav class="w3-bar w3-white w3-card" aria-label="주 메뉴">
-      <a class="w3-bar-item w3-button w3-mobile" href="index.html">홈</a>
-      <a class="w3-bar-item w3-button w3-mobile w3-teal" href="about.html" aria-current="page">내 정보</a>
-      <a class="w3-bar-item w3-button w3-mobile" href="guestbook.html">방명록</a>
+    <!-- 상단 메뉴 바 & 펼침 메뉴 -->
+    <nav class="w3-white w3-card" aria-label="주 메뉴" style="position: relative;">
+      <div class="w3-bar">
+        <button
+          id="menu-button"
+          type="button"
+          class="w3-bar-item w3-button w3-teal"
+          aria-expanded="false"
+          aria-controls="dropdown-menu"
+        >
+          ☰ 메뉴
+        </button>
+      </div>
+
+      <!-- 폭 375px로 펼쳐지는 메뉴 영역 -->
+      <div
+        id="dropdown-menu"
+        class="w3-bar-block w3-white w3-card-4 w3-hide"
+        style="width: 375px; max-width: 100%; position: absolute; left: 0; top: 100%; z-index: 10;"
+      >
+        <a class="w3-bar-item w3-button" href="index.html">홈</a>
+        <a class="w3-bar-item w3-button w3-teal" href="about.html" aria-current="page">내 정보</a>
+        <a class="w3-bar-item w3-button" href="guestbook.html">방명록</a>
+      </div>
     </nav>
     <main class="w3-content w3-padding">
       <section class="w3-container w3-card w3-white w3-margin-top">
@@ -27,7 +48,7 @@
             </tr>
             <tr>
               <td>아이디</td>
-              <td>student01</td>
+              <td>jc</td>
             </tr>
             <tr>
               <td>이메일</td>

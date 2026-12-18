@@ -11,11 +11,33 @@
     <header class="w3-container w3-teal w3-padding-16">
       <h1>jc의 웹 연습장</h1>
     </header>
-    <nav class="w3-bar w3-white w3-card" aria-label="주 메뉴">
-      <a class="w3-bar-item w3-button w3-mobile w3-teal" href="index.html" aria-current="page">홈</a>
-      <a class="w3-bar-item w3-button w3-mobile" href="about.html">내 정보</a>
-      <a class="w3-bar-item w3-button w3-mobile" href="guestbook.html">방명록</a>
+
+    <!-- 상단 메뉴 바 & 펼침 메뉴 -->
+    <nav class="w3-white w3-card" aria-label="주 메뉴" style="position: relative;">
+      <div class="w3-bar">
+        <button
+          id="menu-button"
+          type="button"
+          class="w3-bar-item w3-button w3-teal"
+          aria-expanded="false"
+          aria-controls="dropdown-menu"
+        >
+          ☰ 메뉴
+        </button>
+      </div>
+
+      <!-- 폭 375px로 펼쳐지는 메뉴 영역 -->
+      <div
+        id="dropdown-menu"
+        class="w3-bar-block w3-white w3-card-4 w3-hide"
+        style="width: 375px; max-width: 100%; position: absolute; left: 0; top: 100%; z-index: 10;"
+      >
+        <a class="w3-bar-item w3-button w3-teal" href="index.html" aria-current="page">홈</a>
+        <a class="w3-bar-item w3-button" href="about.html">내 정보</a>
+        <a class="w3-bar-item w3-button" href="guestbook.html">방명록</a>
+      </div>
     </nav>
+
     <main class="w3-content w3-padding">
       <section class="w3-container w3-card w3-white w3-margin-top">
         <h2>소개</h2>
